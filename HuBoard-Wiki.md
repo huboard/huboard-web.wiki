@@ -1,1 +1,1 @@
-This wiki lives at [rauhryan/huboard](https://github.com/rauhryan/huboard/wiki)
+This wiki lives at [huboard/huboard](https://github.com/huboard/huboard/wiki)
