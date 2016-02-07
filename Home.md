@@ -1,0 +1,1 @@
+[HuBoard Wiki](https://github.com/huboard/huboard/wiki)
